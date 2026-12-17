@@ -37,6 +37,8 @@ Variable Cross (entran los dos y los manejas un rato): haz abajo, abajo-atrás, 
 
 En la pantalla táctil, aprieta R1 y R2 con dos dedos a la vez.
 
+También está en un archivo aparte para descargar: [Combos con el compañero.txt](<Combos con el compañero.txt>).
+
 ## Cómo reportar un problema
 
 Usa los Issues de este repositorio: abre la pestaña **Issues** y pulsa **New issue**.
