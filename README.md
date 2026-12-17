@@ -2,7 +2,7 @@
 
 Versión: **Beta 1**
 
-Port por recompilación para Android de Marvel vs. Capcom: Clash of Super Heroes (PlayStation). Se juega con tu propio disco: la app no trae el juego.
+Port por recompilación para Android de Marvel vs. Capcom: Clash of Super Heroes. Se juega con tu propio disco: la app no trae el juego.
 
 ## Cómo se usa
 
@@ -24,7 +24,7 @@ Necesita Android 5 o superior con GPU compatible con OpenGL ES 3.0 (dispositivos
 - Guardado y carga rápidos (Select + L1 guarda), y guardado en ranuras.
 - Botones táctiles editables.
 
-## Combos con los dos personajes
+## Combos con el compañero
 
 Variable Counter (contraataque): mientras bloqueas, haz abajo, abajo-adelante, adelante con la cruceta o la palanca izquierda y, al terminar, aprieta R1 y R2 juntos. Tu compañero entra y contraataca. Necesita nivel 1 de barra.
 
@@ -33,6 +33,19 @@ Variable Combination (los dos lanzan un superataque juntos): haz abajo, abajo-ad
 Variable Cross (entran los dos y los manejas un rato): haz abajo, abajo-atrás, atrás con la cruceta o la palanca izquierda y, al terminar, aprieta R1 y R2 juntos. Atacan los dos al mismo tiempo, con superpoderes sin gastar barra mientras dura. Necesita nivel 2.
 
 En la pantalla táctil, aprieta R1 y R2 con dos dedos a la vez.
+
+## Cómo reportar un problema
+
+Usa los Issues de este repositorio: abre la pestaña **Issues** y pulsa **New issue**.
+
+Cuenta qué pasó y en qué momento del juego. Si puedes, agrega:
+
+- El modelo del teléfono y la versión de Android.
+- La calidad que tenías puesta en Ajustes (Bajo, Medio o Alto).
+- Si jugabas con mando o con los botones táctiles, y qué mando.
+- El formato de tu disco (BIN/CUE, ISO o CHD).
+
+Con eso alcanza para reproducirlo. Antes de abrir uno, revisa si ya hay un issue abierto con lo mismo.
 
 ## Cómo está hecho
 
@@ -46,5 +59,3 @@ Solo para uso personal y no comercial. No lo vendas ni lo uses para obtener dine
 
 - Motor y capa Android base: PolyForm Noncommercial License 1.0.0, Copyright (c) 2026 Matthew Stanley. Solo uso no comercial. Texto: https://polyformproject.org/licenses/noncommercial/1.0.0
 - BIOS incluida: OpenBIOS del proyecto PCSX-Redux, MIT License, Copyright (c) 2019 PCSX-Redux authors. Incluye código de uC-sdk (licencias permisivas).
-- SDL (capa de entrada y ventana): licencia zlib, https://www.libsdl.org
-- Marvel vs. Capcom: Clash of Super Heroes y sus personajes son marcas y obras de sus dueños. Este proyecto no está afiliado a ellos.
