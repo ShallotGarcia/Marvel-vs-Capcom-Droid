@@ -58,7 +58,7 @@ Es un port por recompilación para Android. El programa del juego (el que viene 
 
 No es una descompilación: descompilar sería sacar el código fuente del juego a partir del programa compilado, y eso no se hizo aquí. Lo que hay es el programa traducido a código nativo de Android.
 
-Necesitas tu propio disco de la versión USA (SLUS-01059). Este proyecto no incluye el juego: ni el disco, ni imágenes, ni archivos del juego, ni una BIOS de Sony. Los menús y los controles son una capa propia de Android. El código fuente de este port no se publica.
+Necesitas tu propio disco de la versión USA (SLUS-01059), en BIN/CUE, ISO o CHD; aquí no se incluye el juego. Los menús y los controles son una capa propia de Android. El código fuente de este port no se publica.
 
 ## Uso
 
