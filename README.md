@@ -2,7 +2,11 @@
 
 Versión: **Beta 1**
 
-Port por recompilación para Android de Marvel vs. Capcom: Clash of Super Heroes. Se juega con tu propio disco: la app no trae el juego.
+Port para Android de **Marvel vs. Capcom: Clash of Super Heroes**, el juego de PlayStation de 1999.
+
+Está hecho por **recompilación**: el programa del juego se traduce una vez a código nativo de Android y después corre nativo en el teléfono. No es una descompilación; descompilar sería sacar el código fuente del juego, y eso no se hizo.
+
+Cada persona juega con su propio disco: la app no trae el juego.
 
 ## Cómo se usa
 
@@ -48,7 +52,11 @@ Con eso alcanza para reproducirlo. Antes de abrir uno, revisa si ya hay un issue
 
 ## Cómo está hecho
 
-Es un port por recompilación para Android: el programa del disco se traduce una sola vez a código nativo (recompilación estática) y corre de forma nativa en Android, con una capa que imita la consola. Necesitas tu propio disco. Los menús y controles son una capa propia de Android. El código fuente no se publica aquí. Este proyecto no incluye el disco, ni imágenes, ni archivos del juego, ni una BIOS de Sony.
+Es un port por recompilación para Android. El programa del juego (el que viene en el disco) se traduce una sola vez a código nativo de Android, y después corre nativo en el teléfono, con una capa propia que imita la consola. Eso es recompilación.
+
+No es una descompilación: descompilar sería sacar el código fuente del juego a partir del programa compilado, y eso no se hizo aquí. Lo que hay es el programa traducido a código nativo de Android.
+
+Necesitas tu propio disco de la versión USA (SLUS-01059). Este proyecto no incluye el juego: ni el disco, ni imágenes, ni archivos del juego, ni una BIOS de Sony. Los menús y los controles son una capa propia de Android. El código fuente de este port no se publica.
 
 ## Uso
 
