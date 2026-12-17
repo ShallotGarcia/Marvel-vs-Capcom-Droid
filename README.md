@@ -2,7 +2,7 @@
 
 Versión: **Beta 1**
 
-Marvel vs. Capcom: Clash of Super Heroes, el juego de arcade de 1998 que llegó a PlayStation en 1999, ya está disponible para Android y se juega nativo en el dispositivo. No es un emulador: es el juego porteado por recompilación. **Beta 1**.
+Marvel vs. Capcom: Clash of Super Heroes, el juego de arcade de 1998 que llegó a PlayStation en 1999, ya está disponible para Android y se juega nativo en el dispositivo. No es un emulador: es el juego porteado por recompilación.
 
 Está hecho por **recompilación**: el programa del juego se traduce una vez a código nativo de Android y después corre nativo en el dispositivo Android. No es una descompilación; descompilar sería sacar el código fuente del juego, y eso no se hizo.
 
