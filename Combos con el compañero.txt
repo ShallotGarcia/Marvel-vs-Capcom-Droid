@@ -1,0 +1,9 @@
+Combos con el compañero
+
+Variable Counter (contraataque): mientras bloqueas, haz abajo, abajo-adelante, adelante con la cruceta o la palanca izquierda y, al terminar, aprieta R1 y R2 juntos. Tu compañero entra y contraataca. Necesita nivel 1 de barra.
+
+Variable Combination (los dos lanzan un superataque juntos): haz abajo, abajo-adelante, adelante con la cruceta o la palanca izquierda y, al terminar, aprieta R1 y R2 juntos. Tu compañero aparece y hacen un poder entre los dos. Necesita nivel 2.
+
+Variable Cross (entran los dos y los manejas un rato): haz abajo, abajo-atrás, atrás con la cruceta o la palanca izquierda y, al terminar, aprieta R1 y R2 juntos. Atacan los dos al mismo tiempo, con superpoderes sin gastar barra mientras dura. Necesita nivel 2.
+
+En la pantalla táctil, aprieta R1 y R2 con dos dedos a la vez.
