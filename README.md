@@ -19,7 +19,6 @@ Necesita Android 5 o superior con GPU compatible con OpenGL ES 3.0 (dispositivos
 - Se juega en horizontal.
 - Detección automática del mando: con un mando conectado se ocultan los botones táctiles; sin mando, solo táctil.
 - Menús en español, inglés y portugués. Se manejan con mando: el botón Guía, o Select + Start mantenidos, abre el menú; A acepta, B cierra.
-- Configurar mando paso a paso.
 - Calidad Bajo, Medio o Alto.
 - Guardado y carga rápidos (Select + L1 guarda), y guardado en ranuras.
 - Botones táctiles editables.
