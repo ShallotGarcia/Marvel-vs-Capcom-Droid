@@ -34,7 +34,7 @@ El port no trae sus propios controladores de mando: lee el mando a través de An
 
 Por eso, generalmente, el mando funciona apenas lo conectas, con el Bluetooth encendido y el mando emparejado, sin configurar nada: mientras Android lo reconozca como mando y mande los botones con los nombres de siempre, la app ya sabe qué es cada uno.
 
-Hay algunos mandos que no se conectan así de fácil, y la razón es esa misma. Hay mandos que Android no ve como mando sino como teclado, y otros que mandan los botones con códigos que Android no reconoce como botones de mando. También pasa con algunos mandos por Bluetooth: según el modo en que quedaron emparejados mandan una cosa u otra. En esos casos la app no tiene cómo adivinar qué botón es cuál.
+Hay mandos que Android no ve como mando sino como teclado, y otros que mandan los botones con códigos que Android no reconoce como botones de mando. También pasa con algunos mandos por Bluetooth: según el modo en que quedaron emparejados mandan una cosa u otra. En esos casos la app no tiene cómo adivinar qué botón es cuál.
 
 Para eso está Ajustes > Configurar mando…: la app te va pidiendo las acciones una por una y tú aprietas el botón que quieras para cada una. Así queda guardado lo que manda tu mando, sea el código que sea.
 
