@@ -18,6 +18,16 @@ Cada persona juega con su propio disco: la app no trae el juego.
 
 Necesita Android 5 o superior con GPU compatible con OpenGL ES 3.0 (dispositivos de 64 bits).
 
+## Capturas
+
+Primera pantalla, sin juego cargado.
+
+![Primera pantalla de Marvel vs. Capcom Droid](capturas/primera-pantalla.png)
+
+La misma pantalla con el juego ya cargado. El apartado Ajustes aparece cuando ya hay un disco.
+
+![Primera pantalla con el juego cargado](capturas/juego-cargado.png)
+
 ## Qué incluye
 
 - Se juega en horizontal.
