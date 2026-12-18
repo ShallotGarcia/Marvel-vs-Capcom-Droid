@@ -1,4 +1,4 @@
-# Marvel vs. Capcom Droid
+# MvC Clash Droid
 
 Versión: **Beta 1**
 
@@ -22,7 +22,7 @@ Necesita Android 5 o superior con GPU compatible con OpenGL ES 3.0 (dispositivos
 
 Primera pantalla, sin juego cargado.
 
-![Primera pantalla de Marvel vs. Capcom Droid](capturas/primera-pantalla.png)
+![Primera pantalla de MvC Clash Droid](capturas/primera-pantalla.png)
 
 La misma pantalla con el juego ya cargado. El apartado Ajustes aparece cuando ya hay un disco.
 
@@ -62,11 +62,11 @@ Se abren desde la primera pantalla cuando ya hay un disco cargado. Los interrupt
 - **Tipo de dibujado**: por software o GPU.
 - **Vibración de botones**: vibrar al tocar.
 
-![Ajustes de Marvel vs. Capcom Droid](capturas/ajustes-1.png)
+![Ajustes de MvC Clash Droid](capturas/ajustes-1.png)
 
-![Ajustes de Marvel vs. Capcom Droid](capturas/ajustes-2.png)
+![Ajustes de MvC Clash Droid](capturas/ajustes-2.png)
 
-![Ajustes de Marvel vs. Capcom Droid](capturas/ajustes-3.png)
+![Ajustes de MvC Clash Droid](capturas/ajustes-3.png)
 
 ## Qué incluye
 
