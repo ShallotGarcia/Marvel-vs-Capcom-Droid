@@ -32,13 +32,13 @@ La misma pantalla con el juego ya cargado. El apartado Ajustes aparece cuando ya
 
 El port no trae sus propios controladores de mando: lee el mando a través de Android. Android le avisa cuando se aprieta un botón y cuánto se mueve cada palanca, y el port traduce eso a los botones de la consola.
 
-Por eso, casi siempre, el mando funciona apenas lo conectas, sin configurar nada: mientras Android lo reconozca como mando y mande los botones con los nombres de siempre, la app ya sabe qué es cada uno. Con un mando conectado se esconden los botones táctiles, y vuelven en cuanto tocas la pantalla.
+Por eso, generalmente, el mando funciona apenas lo conectas, con el Bluetooth encendido y el mando emparejado, sin configurar nada: mientras Android lo reconozca como mando y mande los botones con los nombres de siempre, la app ya sabe qué es cada uno.
 
-A veces no funciona, y la razón es esa misma. Hay mandos que Android no ve como mando sino como teclado, y otros que mandan los botones con códigos que Android no reconoce como botones de mando. También pasa con algunos mandos por Bluetooth: según el modo en que quedaron emparejados mandan una cosa u otra, y en un modo pensado para otra cosa Android no los reconoce igual. En esos casos la app no tiene cómo adivinar qué botón es cuál.
+Hay algunos mandos que no se conectan así de fácil, y la razón es esa misma. Hay mandos que Android no ve como mando sino como teclado, y otros que mandan los botones con códigos que Android no reconoce como botones de mando. También pasa con algunos mandos por Bluetooth: según el modo en que quedaron emparejados mandan una cosa u otra. En esos casos la app no tiene cómo adivinar qué botón es cuál.
 
 Para eso está Ajustes > Configurar mando…: la app te va pidiendo las acciones una por una y tú aprietas el botón que quieras para cada una. Así queda guardado lo que manda tu mando, sea el código que sea.
 
-Y lo que conviene saber: si el mando no manda nada que Android pueda ver, configurarlo tampoco lo arregla. No es que cualquier mando funcione.
+Y lo que conviene saber: si el mando no manda nada que Android pueda ver, configurarlo tampoco lo arregla.
 
 Se pueden mapear todos los botones de la cara (Equis, Círculo, Cuadrado y Triángulo), L1, L2, R1 y R2, Start, Select, la cruceta y la palanca izquierda. La palanca derecha no se usa. Tampoco se usa hundir las palancas hacia adentro: eso que en otros mandos se llama L3 (hundir la palanca izquierda) y R3 (hundir la palanca derecha) no hace nada aquí.
 
